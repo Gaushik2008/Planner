@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbit 2027 planner</title>
+<meta name="claude:search" content="A working 2027 planner for laptops. Plan days and weeks by dragging blocks, browse month and year views, run a focus timer and track habits and goals. Ruled almanac layout with a ribbon of every day, keyboard-friendly, with light and dark themes.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+<div class="top"><div class="logo">orbit 27</div><nav id="nav"></nav><div class="side"><button class="btn" id="help" aria-label="Keyboard shortcuts">?</button><button class="btn" id="cmd">Search (Ctrl K)</button><button class="btn" id="theme">Light or dark</button><button class="btn p" id="add">New block (N)</button></div></div>
+<div id="months" aria-hidden="true"></div><div id="ribbon" aria-label="Every day of the year"></div><div class="cap"><span id="doy"></span><span>Sample plans. Changes save in this browser only.</span></div>
+<header><h1 id="title">Today</h1><div id="legend" role="group" aria-label="Show categories"></div><button class="btn" id="prev" aria-label="Previous">‹</button><button class="btn" id="now">Today</button><button class="btn" id="next" aria-label="Next">›</button><div class="qa"><input id="quick" aria-label="Quick add" aria-describedby="hint" autocomplete="off" placeholder="Add: Gym tomorrow 6pm #health"><div id="hint" aria-live="polite">Press / to jump here</div></div></header>
+
+<main id="view"></main>
+</div>
+<dialog id="dlg"></dialog><div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
